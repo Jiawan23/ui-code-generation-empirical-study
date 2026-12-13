@@ -1,0 +1,24 @@
+data
+output
+.env
+
+.vscode
+*__pycache__
+
+# tmp & test files
+tmp
+test.ipynb
+test.py
+tmp.py
+
+
+# latex build files
+latex-proj/*.aux
+latex-proj/*.bbl
+latex-proj/*.blg
+latex-proj/*.fdb_latexmk
+latex-proj/*.fls
+latex-proj/*.log
+latex-proj/*.out
+latex-proj/*.synctex.gz
+latex-proj/main.pdf
